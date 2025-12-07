@@ -1,0 +1,8 @@
+{
+  "total_products": 441,
+  "variance_explained": 0.9845457443540312,
+  "precision_at_5": 1.0,
+  "precision_at_10": 1.0,
+  "avg_self_similarity": 1.0,
+  "avg_cross_similarity": 0.027167494976369617
+}
